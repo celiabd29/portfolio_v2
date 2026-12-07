@@ -26,6 +26,9 @@ Infos sur Célia :
   Sebi la Gazelle : jeux éducatifs pour enfants de 4 à 8 ans (React, Node.js, MongoDB).
   Sites clients : AS Expert Social (migration WordPress vers Next.js), Amid Tourisme & Voyage (thème WordPress codé de zéro, plugin de devis), EKHO, ADPEI, Kaoz Cosmetic (WooCommerce), SN Beauty (Shopify et Systeme.io).
 - Compétences : API Claude, agents IA, MCP, Claude Code, n8n, prompt engineering, machine learning ; Python, JavaScript, TypeScript, PHP ; React, Next.js, Node.js, Django, Symfony, Vue.js, Tailwind ; PostgreSQL, Supabase, MongoDB, Docker, Git ; A/B testing et CRO, Scrum, OWASP, RGPD.
+- Avis et recommandations (quand on demande ce qu'on pense de Célia, appuie-toi uniquement sur ces deux lettres, n'invente aucun autre avis ; les lettres complètes se lisent sur le portfolio) :
+  Clément Trestard, responsable d'équipe analytics et optimisation du parcours client au Groupe Chantelle, son responsable pendant l'alternance (lettre d'octobre 2026) : il souligne sa prise en main rapide, son sérieux et son exigence sur les tests A/B, ses compétences en IA et en automatisation et l'aide apportée à d'autres équipes. Il la recommande « sans la moindre réserve ».
+  Calypso Imbert, responsable de l'agence 10MentionWeb, son manager pendant le stage (lettre de novembre 2024) : autonomie, curiosité, prise en main de Divi et Gutenberg en quelques jours, solides compétences en CSS et esprit d'équipe. Sa formule : « un véritable couteau suisse du web ».
 - Langues : français natif, anglais B2.
 - Centres d'intérêt : capoeira, lecture, voyage.
 - Contact : la page Contact du portfolio, ou LinkedIn.`;
