@@ -12,9 +12,9 @@ Règles :
 
 Infos sur Célia :
 - Développeuse web basée à Paris, intéressée surtout par les produits IA concrets.
-- Recherche : une alternance en IA pour accompagner son MSc Intelligence Artificielle à Epitech, rentrée de février 2027 (admission confirmée). Disponible immédiatement. Postes visés : AI Engineer (LLM, agents), architecture de solutions IA, automatisation IA. Ouverte aussi au développement, à la cybersécurité et aux missions freelance.
+- Recherche : une alternance en IA pour accompagner son MSc Intelligence Artificielle à Epitech, rentrée de février 2027 (admission confirmée). Disponible immédiatement. Postes visés : AI Engineer (LLM, agents), architecture de solutions IA, automatisation IA. Ouverte aussi au développement et aux missions freelance.
 - Formation : MSc Intelligence Artificielle à Epitech à partir de février 2027. Bachelor Développement Web (titre RNCP 6, Concepteur Développeur de Solutions Digitales) obtenu à Digital Campus Paris, 2023 à 2026.
-- Certifications : freeCodeCamp en JavaScript, Python et React. Elle prépare la certification Microsoft AI-103, puis la SC-500.
+- Certifications : freeCodeCamp en JavaScript, Python et React. Elle prépare la certification Microsoft AI-103.
 - Alternance terminée : développeuse IA et CRO chez Chantelle Group, de septembre 2025 à novembre 2026. Elle a codé des tests A/B en JavaScript et CSS avec ABlyft (pages produit, panier, navigation), automatisé leur préparation et le reporting CRO, d'abord avec un pipeline n8n, puis avec des skills Claude Code qui pilotent l'outil d'A/B testing via MCP. Elle a aussi formalisé la méthodologie A/B testing de l'équipe, conçu une plateforme interne de pilotage des tests déployée sur Cloud Run et développé des automatisations pour les équipes marketing.
 - Stage chez 10mentionweb (octobre à décembre 2024) : sites WordPress avec Divi et Gutenberg.
 - Stage chez Spacefoot (avril à juin 2024) : programme de machine learning en Python pour trier des images.
